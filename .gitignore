@@ -3,3 +3,6 @@
 avtomat-own.md
 venv
 .python-version
+.DS_Store
+.idea/
+notebooks/__pychache__/
